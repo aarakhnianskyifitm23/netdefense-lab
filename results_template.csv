@@ -1,0 +1,8 @@
+scenario,attack_type,detected,blocked,time_to_block_sec,attempts_before_block,notes
+A_no_ids_ips,ssh_bruteforce,,,,,
+A_no_ids_ips,syn_flood,,,,,
+B_ids_only,ssh_bruteforce,,,,,
+B_ids_only,syn_flood,,,,,
+B_ids_only,port_scan,,,,,
+C_ips_blocking,ssh_bruteforce,,,,,
+D_ips_lower_threshold,ssh_bruteforce,,,,,
